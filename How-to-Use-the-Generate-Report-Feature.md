@@ -3,6 +3,8 @@ Essentially, Ashlab Web Application is a software developed to monitor all labor
 it displays as :
 
 Date/Time                Activity
+
+
 3/03/2016 10:30pm        Username joseph.nsiah logged into the program
 
 3/03/2016 10:35pm        Username akorsah granted joseph.nsiah an equipment request.
