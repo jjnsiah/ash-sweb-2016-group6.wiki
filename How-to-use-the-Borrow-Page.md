@@ -1,5 +1,6 @@
 ## The ajax Borrow page
-# This page basically displays a full list of all equipment in Ash-labs. The only requirement to access this page is for the User to be a student. When you visit your student Dashboard, select Borrow Equipment.
+
+This page basically displays a full list of all equipment in Ash-labs. The only requirement to access this page is for the User to be a student. When you visit your student Dashboard, select Borrow Equipment.
 Now you are on the Borrow page!
 Steps:
 1. In each row of the list of displayed items, you would see a status column
