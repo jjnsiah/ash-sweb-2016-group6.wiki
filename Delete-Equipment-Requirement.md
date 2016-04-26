@@ -1,0 +1,3 @@
+The delete equipment function allows for an Ashesi University faculty who has logged into the AshLabs software to remove records of particular equipment in the equipment table.
+When the user clicks on the delete button, the barcode of the equipment that is in that row is taken and relayed to the database for that record to be deleted.
+After this, the record in the user front is automatically taken off without reloading the page, indicating that the equipment has really been deleted.
